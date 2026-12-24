@@ -17,7 +17,8 @@ outputs/
 *.faiss
 *.log
 
-# editor / assistant settings
+# editor / assistant / build cache settings
 .claude/
 .vscode/
 .idea/
+.gradle/
