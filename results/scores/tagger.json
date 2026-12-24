@@ -1,0 +1,380 @@
+{
+ "B3": {
+  "macro_f1": 0.3876010978452059,
+  "micro_f1": 0.5123849964614295,
+  "per_category": {
+   "First Party Collection/Use": {
+    "precision": 0.6241830065359477,
+    "recall": 0.80083857442348,
+    "f1": 0.7015610651974289,
+    "support": 477
+   },
+   "Third Party Sharing/Collection": {
+    "precision": 0.5616161616161616,
+    "recall": 0.8011527377521613,
+    "f1": 0.6603325415676958,
+    "support": 347
+   },
+   "User Choice/Control": {
+    "precision": 0.33246753246753247,
+    "recall": 0.6701570680628273,
+    "f1": 0.44444444444444453,
+    "support": 191
+   },
+   "User Access, Edit and Deletion": {
+    "precision": 0.4083333333333333,
+    "recall": 0.6363636363636364,
+    "f1": 0.49746192893401014,
+    "support": 77
+   },
+   "Data Retention": {
+    "precision": 0.8888888888888888,
+    "recall": 0.125,
+    "f1": 0.2191780821917808,
+    "support": 64
+   },
+   "Data Security": {
+    "precision": 0.36470588235294116,
+    "recall": 0.27927927927927926,
+    "f1": 0.31632653061224486,
+    "support": 111
+   },
+   "Policy Change": {
+    "precision": 0.13877551020408163,
+    "recall": 0.5964912280701754,
+    "f1": 0.2251655629139073,
+    "support": 57
+   },
+   "Do Not Track": {
+    "precision": 0.1111111111111111,
+    "recall": 1.0,
+    "f1": 0.19999999999999998,
+    "support": 6
+   },
+   "International and Specific Audiences": {
+    "precision": 0.25757575757575757,
+    "recall": 0.14912280701754385,
+    "f1": 0.18888888888888886,
+    "support": 114
+   },
+   "Other": {
+    "precision": 0.6194331983805668,
+    "recall": 0.32075471698113206,
+    "f1": 0.4226519337016575,
+    "support": 477
+   }
+  },
+  "n_segments": 1140,
+  "n_predicted": 1140
+ },
+ "S3": {
+  "macro_f1": 0.7793088985201275,
+  "micro_f1": 0.8078069937652481,
+  "per_category": {
+   "First Party Collection/Use": {
+    "precision": 0.8948545861297539,
+    "recall": 0.8385744234800838,
+    "f1": 0.8658008658008658,
+    "support": 477
+   },
+   "Third Party Sharing/Collection": {
+    "precision": 0.9058823529411765,
+    "recall": 0.8876080691642652,
+    "f1": 0.8966521106259098,
+    "support": 347
+   },
+   "User Choice/Control": {
+    "precision": 0.7041420118343196,
+    "recall": 0.6230366492146597,
+    "f1": 0.6611111111111112,
+    "support": 191
+   },
+   "User Access, Edit and Deletion": {
+    "precision": 0.9090909090909091,
+    "recall": 0.6493506493506493,
+    "f1": 0.7575757575757576,
+    "support": 77
+   },
+   "Data Retention": {
+    "precision": 1.0,
+    "recall": 0.25,
+    "f1": 0.4,
+    "support": 64
+   },
+   "Data Security": {
+    "precision": 0.8279569892473119,
+    "recall": 0.6936936936936937,
+    "f1": 0.7549019607843137,
+    "support": 111
+   },
+   "Policy Change": {
+    "precision": 0.8431372549019608,
+    "recall": 0.7543859649122807,
+    "f1": 0.7962962962962964,
+    "support": 57
+   },
+   "Do Not Track": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 6
+   },
+   "International and Specific Audiences": {
+    "precision": 0.9494949494949495,
+    "recall": 0.8245614035087719,
+    "f1": 0.8826291079812207,
+    "support": 114
+   },
+   "Other": {
+    "precision": 0.766260162601626,
+    "recall": 0.790356394129979,
+    "f1": 0.7781217750257997,
+    "support": 477
+   }
+  },
+  "n_segments": 1140,
+  "n_predicted": 1140
+ },
+ "claims_prompted": {
+  "macro_f1": 0.31100153799874153,
+  "micro_f1": 0.35056253057231374,
+  "per_category": {
+   "First Party Collection/Use": {
+    "precision": 0.6547842401500938,
+    "recall": 0.7316561844863732,
+    "f1": 0.6910891089108911,
+    "support": 477
+   },
+   "Third Party Sharing/Collection": {
+    "precision": 0.4745762711864407,
+    "recall": 0.8876080691642652,
+    "f1": 0.6184738955823293,
+    "support": 347
+   },
+   "User Choice/Control": {
+    "precision": 0.35051546391752575,
+    "recall": 0.5340314136125655,
+    "f1": 0.42323651452282157,
+    "support": 191
+   },
+   "User Access, Edit and Deletion": {
+    "precision": 0.12365591397849462,
+    "recall": 0.8961038961038961,
+    "f1": 0.21732283464566932,
+    "support": 77
+   },
+   "Data Retention": {
+    "precision": 0.08608321377331421,
+    "recall": 0.9375,
+    "f1": 0.15768725361366623,
+    "support": 64
+   },
+   "Data Security": {
+    "precision": 0.782608695652174,
+    "recall": 0.32432432432432434,
+    "f1": 0.4585987261146497,
+    "support": 111
+   },
+   "Policy Change": {
+    "precision": 0.15789473684210525,
+    "recall": 0.631578947368421,
+    "f1": 0.2526315789473684,
+    "support": 57
+   },
+   "Do Not Track": {
+    "precision": 0.01652892561983471,
+    "recall": 1.0,
+    "f1": 0.032520325203252036,
+    "support": 6
+   },
+   "International and Specific Audiences": {
+    "precision": 0.11515151515151516,
+    "recall": 0.8333333333333334,
+    "f1": 0.2023429179978701,
+    "support": 114
+   },
+   "Other": {
+    "precision": 0.6363636363636364,
+    "recall": 0.029350104821802937,
+    "f1": 0.056112224448897796,
+    "support": 477
+   }
+  },
+  "n_segments": 1140,
+  "n_predicted": 1140,
+  "tuple_does": {
+   "precision": 0.21299342105263158,
+   "recall": 0.15471923536439666,
+   "f1": 0.17923875432525954,
+   "support": 1674
+  },
+  "tuple_third_party": {
+   "precision": 0.05945121951219512,
+   "recall": 0.047619047619047616,
+   "f1": 0.05288135593220339,
+   "support": 819
+  },
+  "unparseable": 0
+ },
+ "claims_finetuned": {
+  "macro_f1": 0.7126189976476061,
+  "micro_f1": 0.7103109656301145,
+  "per_category": {
+   "First Party Collection/Use": {
+    "precision": 0.9698996655518395,
+    "recall": 0.6079664570230608,
+    "f1": 0.7474226804123713,
+    "support": 477
+   },
+   "Third Party Sharing/Collection": {
+    "precision": 0.9301310043668122,
+    "recall": 0.6138328530259366,
+    "f1": 0.7395833333333334,
+    "support": 347
+   },
+   "User Choice/Control": {
+    "precision": 0.5440613026819924,
+    "recall": 0.743455497382199,
+    "f1": 0.6283185840707964,
+    "support": 191
+   },
+   "User Access, Edit and Deletion": {
+    "precision": 0.7428571428571429,
+    "recall": 0.6753246753246753,
+    "f1": 0.7074829931972789,
+    "support": 77
+   },
+   "Data Retention": {
+    "precision": 0.95,
+    "recall": 0.296875,
+    "f1": 0.45238095238095244,
+    "support": 64
+   },
+   "Data Security": {
+    "precision": 0.9672131147540983,
+    "recall": 0.5315315315315315,
+    "f1": 0.6860465116279071,
+    "support": 111
+   },
+   "Policy Change": {
+    "precision": 0.8837209302325582,
+    "recall": 0.6666666666666666,
+    "f1": 0.7599999999999999,
+    "support": 57
+   },
+   "Do Not Track": {
+    "precision": 1.0,
+    "recall": 0.8333333333333334,
+    "f1": 0.9090909090909091,
+    "support": 6
+   },
+   "International and Specific Audiences": {
+    "precision": 0.9868421052631579,
+    "recall": 0.6578947368421053,
+    "f1": 0.7894736842105263,
+    "support": 114
+   },
+   "Other": {
+    "precision": 0.6005873715124816,
+    "recall": 0.8574423480083857,
+    "f1": 0.7063903281519862,
+    "support": 477
+   }
+  },
+  "n_segments": 1140,
+  "n_predicted": 1140,
+  "tuple_does": {
+   "precision": 0.6621052631578948,
+   "recall": 0.37574671445639185,
+   "f1": 0.47942073170731697,
+   "support": 1674
+  },
+  "tuple_third_party": {
+   "precision": 0.4897360703812317,
+   "recall": 0.2039072039072039,
+   "f1": 0.28793103448275864,
+   "support": 819
+  },
+  "unparseable": 0
+ },
+ "S4_policylint": {
+  "tuple_does": {
+   "precision": 0.4488888888888889,
+   "recall": 0.06033452807646356,
+   "f1": 0.10637177461822012,
+   "support": 1674
+  },
+  "tuple_third_party": {
+   "precision": 0.5428571428571428,
+   "recall": 0.0463980463980464,
+   "f1": 0.08548931383577055,
+   "support": 819
+  },
+  "stats": {
+   "segments": 1140,
+   "statements": 314,
+   "raw_statements": 1518
+  }
+ },
+ "S4_poligraph": {
+  "tuple_does": {
+   "precision": 0.4514480408858603,
+   "recall": 0.15830346475507767,
+   "f1": 0.23440955329500224,
+   "support": 1674
+  },
+  "tuple_third_party": {
+   "precision": 0.31666666666666665,
+   "recall": 0.0695970695970696,
+   "f1": 0.11411411411411414,
+   "support": 819
+  },
+  "stats": {
+   "policies": 31,
+   "collect_edges": 597,
+   "no_actor_edges": 55,
+   "sentences": 850,
+   "sentences_unmatched": 41
+  }
+ },
+ "S4_policylint_own_name": {
+  "tuple_does": {
+   "precision": 0.4444444444444444,
+   "recall": 0.05973715651135006,
+   "f1": 0.10531858873091102,
+   "support": 1674
+  },
+  "tuple_third_party": {
+   "precision": 0.5441176470588235,
+   "recall": 0.045177045177045176,
+   "f1": 0.0834272829763247,
+   "support": 819
+  },
+  "stats": {
+   "segments": 1140,
+   "statements": 314,
+   "raw_statements": 1518
+  }
+ },
+ "S4_poligraph_own_name": {
+  "tuple_does": {
+   "precision": 0.47715736040609136,
+   "recall": 0.16845878136200718,
+   "f1": 0.24900662251655628,
+   "support": 1674
+  },
+  "tuple_third_party": {
+   "precision": 0.4090909090909091,
+   "recall": 0.06593406593406594,
+   "f1": 0.11356466876971609,
+   "support": 819
+  },
+  "stats": {
+   "policies": 31,
+   "collect_edges": 597,
+   "no_actor_edges": 55,
+   "sentences": 850,
+   "sentences_unmatched": 41
+  }
+ }
+}
